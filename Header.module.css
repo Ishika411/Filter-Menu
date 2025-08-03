@@ -1,0 +1,47 @@
+.headerBar {
+    background-color: #0a2036;
+    padding:0 3.5rem;
+    padding-top:2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 10.5rem;
+}
+
+.logoContainer {
+    width: 100%;
+    min-height: 5.5rem;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+    justify-content: space-between;
+    align-items: center;
+}
+@media screen and (min-width:700px) {
+    .logoContainer{
+        flex-direction: row;
+    }
+}
+.logoName {
+    color: white;
+    font-size: 3rem;
+}
+
+.logoName span {
+    color: red;
+}
+
+.searchBar {
+    min-width: 15rem;
+    padding: 0.3rem;
+    height: 1.7rem;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid red;
+    font-size: 16px;
+    color:white;
+}
+
+.searchBar placeholder{
+    color: white;
+}

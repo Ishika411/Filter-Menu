@@ -1,0 +1,15 @@
+.menuBox{
+    padding-top: 2rem;
+    display: flex;
+    min-height: 400px;
+    padding-bottom: 2rem;
+}
+.allCards{
+    margin: 0 auto;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap:2rem;
+    justify-content: center;
+    align-items: center;
+}
